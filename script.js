@@ -3,8 +3,7 @@
 
 // Fecha especial de nuestra historia
 // Cambia la fecha por la fecha que desees
-const fechaInicio = new Date("2025-01-01");
-
+const fechaInicio = new Date(2026, 10, 8);
 function actualizarContador() {
     const hoy = new Date();
 
